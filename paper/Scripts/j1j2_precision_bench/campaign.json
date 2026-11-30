@@ -1,0 +1,32 @@
+{
+  "Lx": 6,
+  "Ly": 6,
+  "J1": 1.0,
+  "J2": 0.5,
+  "patch_size": 3,
+  "depth": 6,
+  "channels": 12,
+  "heads": 4,
+  "phase_scale": 1.0,
+  "seed": 1234,
+  "sampler_seed": 4321,
+  "global_exchange_probability": 0.75,
+  "num_chains": 2000,
+  "samples": 2000,
+  "sweep_steps": 144,
+  "thermalization_sweeps": 0,
+  "initial_thermalization_sweeps": 20,
+  "learning_rate": 0.05,
+  "diagonal_shift": 0.001,
+  "maximum_step_norm": 0.5,
+  "steps": 5000,
+  "probe_batch_sizes": [
+    512,
+    256,
+    128,
+    64,
+    32
+  ],
+  "probe_timeout_s": 1800,
+  "checkpoint_every": 25
+}
